@@ -1,0 +1,25 @@
+{
+  "Name": "Neural Reorganisation of Dialect Perception in Four- and Six-Month-Old Infants [data]",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Wüstenberg, Torsten",
+    "Paillereau, Nikola"
+  ],
+  "EthicsApprovals": [
+    "The study protocol was reviewed and approved by the Ethics Committee of the Institute of Psychology of the Czech Academy of Sciences (approval reference number PSU-538/Brno/2024, dated June 3, 2024). All procedures performed in this study were conducted in accordance with the relevant laws, institutional guidelines, and the ethical standards outlined in the Declaration of Helsinki. (elsevier_xml:10.1016/j.neuroimage.2026.122006)"
+  ],
+  "ReferencesAndLinks": [
+    "https://heidata.uni-heidelberg.de/dataset.xhtml?persistentId=doi:10.11588/data/A8SP7X",
+    "https://doi.org/10.1016/j.neuroimage.2026.122006"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://heidata.uni-heidelberg.de/dataset.xhtml?persistentId=doi:10.11588/data/A8SP7X",
+      "DOI": "doi:10.11588/data/a8sp7x"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
