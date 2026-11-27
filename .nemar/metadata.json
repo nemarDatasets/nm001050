@@ -1,0 +1,83 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Wüstenberg, Torsten": {
+      "orcid": "0000-0001-8408-2864",
+      "affiliations": [
+        {
+          "name": "Universität Heidelberg"
+        }
+      ]
+    },
+    "Paillereau, Nikola": {
+      "orcid": "0000-0002-3162-7231",
+      "affiliations": [
+        {
+          "name": "Czech Academy of Sciences"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.11588/data/a8sp7x",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuroimage.2026.122006",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001050",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001050",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Neural Reorganisation of Dialect Perception in Four- and Six-Month-Old Infants [data]",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "57.81 MB (74 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A longitudinal functional near-infrared spectroscopy (fNIRS) dataset investigating how the infant brain processes dialect perception at four and six months of age. It supports analysis of neural reorganisation within a narrow two-month developmental window in early infancy. The data are BIDS-formatted and released under CC-BY-4.0.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "infant"
+    },
+    {
+      "term": "dialect perception"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "language development"
+    },
+    {
+      "term": "longitudinal study"
+    }
+  ],
+  "source_hash": "44ca42af2697eb4d10e6a07cfe3d4254b3462999829cbae7605c0cc686c400b7"
+}
