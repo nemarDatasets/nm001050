@@ -1,2 +1,4 @@
+1.0.1 2026-11-28
+  - participants.tsv: removed the row sub-01, which has no recording. The upstream archive 02_fNIRS_rawData.zip (heiDATA doi:10.11588/data/A8SP7X) holds 73 SNIRF recordings (36 in folder 4m, 37 in folder 6m); the conversion numbered them sub-02 to sub-74 and left an empty sub-01. No data file changed.
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
