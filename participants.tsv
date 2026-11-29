@@ -1,74 +1,38 @@
-participant_id
-sub-02
-sub-03
-sub-04
-sub-05
-sub-06
-sub-07
-sub-08
-sub-09
-sub-10
-sub-11
-sub-12
-sub-13
-sub-14
-sub-15
-sub-16
-sub-17
-sub-18
-sub-19
-sub-20
-sub-21
-sub-22
-sub-23
-sub-24
-sub-25
-sub-26
-sub-27
-sub-28
-sub-29
-sub-30
-sub-31
-sub-32
-sub-33
-sub-34
-sub-35
-sub-36
-sub-37
-sub-38
-sub-39
-sub-40
-sub-41
-sub-42
-sub-43
-sub-44
-sub-45
-sub-46
-sub-47
-sub-48
-sub-49
-sub-50
-sub-51
-sub-52
-sub-53
-sub-54
-sub-55
-sub-56
-sub-57
-sub-58
-sub-59
-sub-60
-sub-61
-sub-62
-sub-63
-sub-64
-sub-65
-sub-66
-sub-67
-sub-68
-sub-69
-sub-70
-sub-71
-sub-72
-sub-73
-sub-74
+participant_id	source_id	sessions
+sub-001	001	4m,6m
+sub-004	004	4m,6m
+sub-015	015	4m,6m
+sub-033	033	4m,6m
+sub-035	035	4m,6m
+sub-037	037	6m
+sub-040	040	4m,6m
+sub-042	042	4m,6m
+sub-047	047	4m,6m
+sub-048	048	4m,6m
+sub-050	050	4m,6m
+sub-051	051	4m,6m
+sub-058	058	4m,6m
+sub-059	059	4m,6m
+sub-063	063	4m,6m
+sub-065	065	4m,6m
+sub-067	067	4m,6m
+sub-069	069	4m,6m
+sub-070	070	4m,6m
+sub-071	071	4m,6m
+sub-076	076	4m,6m
+sub-078	078	4m,6m
+sub-082	082	4m,6m
+sub-083	083	4m,6m
+sub-085	085	4m,6m
+sub-086	086	4m,6m
+sub-093	093	4m,6m
+sub-095	095	4m,6m
+sub-096	096	4m,6m
+sub-103	103	4m,6m
+sub-106	106	4m,6m
+sub-108	108	4m,6m
+sub-110	110	4m,6m
+sub-114	114	4m,6m
+sub-117	117	4m,6m
+sub-118	118	4m,6m
+sub-120	120	4m,6m

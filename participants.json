@@ -1,0 +1,8 @@
+{
+  "source_id": {
+    "Description": "Infant code of the source release (leading number of the source file name in 02_fNIRS_rawData.zip, heiDATA doi:10.11588/data/A8SP7X)."
+  },
+  "sessions": {
+    "Description": "Ages at which this infant was recorded: 4m = folder 4m (four months), 6m = folder 6m (six months) of the source release."
+  }
+}

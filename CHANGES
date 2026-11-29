@@ -1,3 +1,6 @@
+1.0.2 2026-11-28
+  - Subjects and sessions follow the source release: one subject per infant (37) with sessions 4m and 6m (73 recordings); was one subject per file. Files renamed, signal files unchanged. Task label set to dialect.
+
 1.0.1 2026-11-28
   - participants.tsv: removed the row sub-01, which has no recording. The upstream archive 02_fNIRS_rawData.zip (heiDATA doi:10.11588/data/A8SP7X) holds 73 SNIRF recordings (36 in folder 4m, 37 in folder 6m); the conversion numbered them sub-02 to sub-74 and left an empty sub-01. No data file changed.
 1.0.0 2026-11-27

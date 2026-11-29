@@ -1,0 +1,11 @@
+{
+  "TaskName": "dialect",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 32,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 6,
+  "RecordingDuration": 588.153,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "TaskDescription": "Infants listened to their native Standard Czech and to the unfamiliar Silesian dialect. Source record: \"we tested 37 infants exposed to Standard Czech from birth on their ability to discriminate the familiar language variant from the unfamiliar Silesian dialect\" (heiDATA doi:10.11588/data/A8SP7X). The task label is derived from the source file names (dial)."
+}
