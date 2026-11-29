@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Neural Reorganisation of Dialect Perception in Four- and Six-Month-Old Infants [data]",
+  "description": "A longitudinal functional near-infrared spectroscopy (fNIRS) dataset of infants recorded at four and six months of age while perceiving dialects. It contains 73 recordings from 37 infants, 36 of whom were recorded in both sessions, and supports the study of neural reorganization of dialect perception in a critical two-month window in infancy. The data are organized in BIDS with SNIRF files.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Wüstenberg, Torsten": {
       "orcid": "0000-0001-8408-2864",
@@ -19,6 +23,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "infant"
+    },
+    {
+      "term": "dialect perception"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "language development"
+    },
+    {
+      "term": "longitudinal study"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.11588/data/a8sp7x",
@@ -41,14 +65,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Neural Reorganisation of Dialect Perception in Four- and Six-Month-Old Infants [data]",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "57.81 MB (74 files)"
   ],
@@ -58,26 +79,6 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A longitudinal functional near-infrared spectroscopy (fNIRS) dataset investigating how the infant brain processes dialect perception at four and six months of age. It supports analysis of neural reorganisation within a narrow two-month developmental window in early infancy. The data are BIDS-formatted and released under CC-BY-4.0.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "infant"
-    },
-    {
-      "term": "dialect perception"
-    },
-    {
-      "term": "speech perception"
-    },
-    {
-      "term": "language development"
-    },
-    {
-      "term": "longitudinal study"
-    }
-  ],
-  "source_hash": "44ca42af2697eb4d10e6a07cfe3d4254b3462999829cbae7605c0cc686c400b7"
+  "methods_description": "fNIRS recordings were acquired in SNIRF format from infants at four and six months of age during a dialect perception paradigm. Each infant is a subject with two sessions (ses-4m and ses-6m).",
+  "source_hash": "36c6f381a1770f8e732d82578398fc98ef5bb479e67fff81061b17b5448fd5ff"
 }
