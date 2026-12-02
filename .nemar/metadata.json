@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural Reorganisation of Dialect Perception in Four- and Six-Month-Old Infants [data]",
-  "description": "A longitudinal functional near-infrared spectroscopy (fNIRS) dataset of infants recorded at four and six months of age while perceiving dialects. It contains 73 recordings from 37 infants, 36 of whom were recorded in both sessions, and supports the study of neural reorganization of dialect perception in a critical two-month window in infancy. The data are organized in BIDS with SNIRF files.",
+  "description": "A longitudinal functional near-infrared spectroscopy (fNIRS) dataset of infants recorded at four and six months of age while perceiving dialect stimuli. It includes 73 recordings from 37 infants, 36 of whom were recorded in both sessions, and is organised in BIDS format. The data support research on neural reorganisation of dialect perception during a critical window in early infancy.",
+  "methods_description": "fNIRS recordings were acquired in SNIRF format from infants at four and six months of age during a dialect perception paradigm. Each infant is a subject with two sessions (ses-4m and ses-6m).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,13 +35,15 @@
       "term": "dialect perception"
     },
     {
-      "term": "speech perception"
-    },
-    {
       "term": "language development"
     },
     {
       "term": "longitudinal study"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -75,10 +78,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "methods_description": "fNIRS recordings were acquired in SNIRF format from infants at four and six months of age during a dialect perception paradigm. Each infant is a subject with two sessions (ses-4m and ses-6m).",
-  "source_hash": "36c6f381a1770f8e732d82578398fc98ef5bb479e67fff81061b17b5448fd5ff"
+  "source_hash": "095e9f9779557338e1c1fb93d20412de137c96b9f0d415a70c56aecdd9cdf859"
 }
