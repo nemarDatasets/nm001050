@@ -1,3 +1,6 @@
+1.0.3 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.2 2026-11-28
   - Subjects and sessions follow the source release: one subject per infant (37) with sessions 4m and 6m (73 recordings); was one subject per file. Files renamed, signal files unchanged. Task label set to dialect.
 
