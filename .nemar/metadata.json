@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural Reorganisation of Dialect Perception in Four- and Six-Month-Old Infants [data]",
-  "description": "A longitudinal functional near-infrared spectroscopy (fNIRS) dataset of infants recorded at four and six months of age while perceiving dialect stimuli. It includes 73 recordings from 37 infants, 36 of whom were recorded in both sessions, and is organised in BIDS format. The data support research on neural reorganisation of dialect perception during a critical window in early infancy.",
-  "methods_description": "fNIRS recordings were acquired in SNIRF format from infants at four and six months of age during a dialect perception paradigm. Each infant is a subject with two sessions (ses-4m and ses-6m).",
+  "description": "A longitudinal functional near-infrared spectroscopy (fNIRS) dataset of infants recorded at four and six months of age while perceiving dialects. It supports investigation of neural reorganisation of dialect perception within a critical two-month window in infancy. The data comprise 73 recordings from 37 infants, organised in BIDS with two sessions per infant.",
+  "methods_description": "fNIRS recordings in SNIRF format were collected from infants at four and six months of age during a dialect perception paradigm. Of the 37 infants, 36 have both sessions. The data are organised with one subject per infant and sessions ses-4m and ses-6m.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -41,9 +41,7 @@
       "term": "longitudinal study"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "critical period"
     }
   ],
   "related_identifiers": [
@@ -83,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "095e9f9779557338e1c1fb93d20412de137c96b9f0d415a70c56aecdd9cdf859"
+  "source_hash": "60a3068a787f811d536a16034102aef2aeea365e8e4a0b38b583f6ff2f82c05d"
 }
